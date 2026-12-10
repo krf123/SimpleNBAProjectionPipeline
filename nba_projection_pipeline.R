@@ -216,7 +216,7 @@ team_display_names <- tribble(
   "CHA", "Charlotte Hornets",    "CHI", "Chicago Bulls",        "CLE", "Cleveland Cavaliers",
   "DAL", "Dallas Mavericks",     "DEN", "Denver Nuggets",       "DET", "Detroit Pistons",
   "GSW", "Golden State Warriors","HOU", "Houston Rockets",      "IND", "Indiana Pacers",
-  "LAC", "LA Clippers",          "LAL", "Los Angeles Lakers",   "MEM", "Memphis Grizzlies",
+  "LAC", "Los Angeles Clippers", "LAL", "Los Angeles Lakers",   "MEM", "Memphis Grizzlies",
   "MIA", "Miami Heat",           "MIL", "Milwaukee Bucks",      "MIN", "Minnesota Timberwolves",
   "NOP", "New Orleans Pelicans", "NYK", "New York Knicks",      "OKC", "Oklahoma City Thunder",
   "ORL", "Orlando Magic",        "PHI", "Philadelphia 76ers",   "PHX", "Phoenix Suns",
